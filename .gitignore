@@ -1,0 +1,4 @@
+node_modules
+dist
+Pinch.app/
+.swift-cache/
